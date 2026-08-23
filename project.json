@@ -1,0 +1,47 @@
+{
+  "title": "Puzzle",
+  "author": "Ing. Alvaro Mendoza (Especialista)",
+  "school": "AM DATA EIRL",
+  "date": "23/08/26",
+  "areaCodes": [
+    "vip"
+  ],
+  "areas": {
+    "es": "Plástica y visual"
+  },
+  "levelCodes": [
+    "INF",
+    "PRI"
+  ],
+  "levels": {
+    "es": "Infantil (3-6), Primaria (6-12)"
+  },
+  "description": {
+    "es": "Mi primer puzzle"
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "puzzle.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 6,
+  "totalSize": 5021123,
+  "files": [
+    "001._dlg_-_la_quiero_a_morir.mp3",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "leon-resized.jpg",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "puzzle.jclic",
+    "puzzle.jclic.js"
+  ]
+}
